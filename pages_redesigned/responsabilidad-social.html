@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ========================================== -->
+    <!-- [SEO] OPTIMIZACIÓN NIVEL DIOS - LEGAL      -->
+    <!-- ========================================== -->
+    <title>Protección de Datos Personales | Akira Box Ecuador</title>
+    <meta name="description" content="Conoce nuestra Política de Protección de Datos Personales. En Akira Box garantizamos la seguridad, confidencialidad y el manejo ético de tu información según la Ley Orgánica de Protección de Datos Personales de Ecuador.">
+    <meta name="keywords" content="proteccion de datos ecuador, privacidad akira box, ley de datos personales ecuador, seguridad de informacion courier, terminos y condiciones akira box, derechos arco ecuador, confidencialidad logistica">
+    <meta name="author" content="Akira Box">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://akira.georgeleines.com/proteccion-de-datos-personales/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Seguridad y Confidencialidad | Akira Box">
+    <meta property="og:description" content="Tus datos están protegidos con nosotros. Conoce cómo gestionamos tu información bajo estándares internacionales.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://akira.georgeleines.com/proteccion-de-datos-personales/">
+
+    <!-- Tipografía Premium: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Iconos Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS (Configuración con paleta ROJO/NEGRO/BLANCO) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            dark: '#0a0305',
+                            surface: '#140810',
+                            card: '#1c0d14',
+                            primary: '#a9060f',
+                            primaryHover: '#870511',
+                            accent: '#ffffff',
+                            accentHover: '#f4f4f5'
+                        }
+                    },
+                    animation: {
+                        'marquee': 'marquee 28s linear infinite',
+                        'blob': 'blob 8s infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        },
+                        blob: {
+                            '0%,100%': { transform: 'translate(0,0) scale(1)' },
+                            '33%': { transform: 'translate(30px,-50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px,20px) scale(0.9)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-left { opacity: 0; transform: translateX(-40px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
+        .reveal-left.active { opacity: 1; transform: translateX(0); }
+        .reveal-right { opacity: 0; transform: translateX(40px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
+        .reveal-right.active { opacity: 1; transform: translateX(0); }
+
+        /* Dropdowns Header */
+        .dropdown-menu { 
+            visibility: hidden; opacity: 0; transform: translateY(10px); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); pointer-events: none; 
+        }
+        .nav-dropdown:hover .dropdown-menu, .dropdown-menu.show { 
+            visibility: visible; opacity: 1; transform: translateY(0); pointer-events: auto; 
+        }
+
+        /* Glass Nav */
+        .glass-dark {
+            background: rgba(10, 3, 5, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(169, 6, 15, 0.18);
+        }
+
+        /* Gradients */
+        .text-gradient-red {
+            background: linear-gradient(135deg, #ffffff 30%, #a9060f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(to right, #a9060f, #6e040a);
+            box-shadow: 0 4px 20px rgba(169, 6, 15, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(169, 6, 15, 0.6);
+        }
+
+        /* Section gradient backgrounds */
+        .section-dark {
+            background: linear-gradient(180deg, #0a0305 0%, #0d0508 100%);
+        }
+        .section-surface {
+            background: linear-gradient(135deg, #140810 0%, #1a0d12 50%, #0f0508 100%);
+        }
+        .section-card {
+            background: linear-gradient(135deg, #1c0d14 0%, #240f18 100%);
+        }
+
+        /* Hero overlay */
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(10,3,5,0.85) 0%, rgba(10,3,5,0.5) 50%, rgba(169,6,15,0.15) 100%);
+        }
+
+        /* Success pulse */
+        .success-pulse { animation: pulse-shadow 2s infinite; }
+        @keyframes pulse-shadow {
+            0% { box-shadow: 0 0 0 0 rgba(169, 6, 15, 0.4); }
+            70% { box-shadow: 0 0 0 20px rgba(169, 6, 15, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(169, 6, 15, 0); }
+        }
+
+        /* Form gradient */
+        .form-brand-gradient {
+            background-color: #0a0305;
+            background-image: linear-gradient(135deg, #0a0305 0%, #1c0d14 50%, #a9060f 100%);
+        }
+
+        /* Menu móvil scroll prevent */
+        body.menu-open { overflow: hidden; }
+
+        /* Carousel */
+        .carousel-track {
+            display: flex;
+            width: max-content;
+            animation: marquee 28s linear infinite;
+        }
+        .carousel-track:hover { animation-play-state: paused; }
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Card hover effects */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(169, 6, 15, 0.2);
+        }
+
+        /* Border accent */
+        .border-accent { border-left: 4px solid #a9060f; }
+
+        /* Logo pro effect */
+        .logo-pro-effect {
+            filter: brightness(0.85) contrast(1.1);
+            transition: filter 0.3s ease;
+        }
+        .logo-container:hover .logo-pro-effect {
+            filter: brightness(1) contrast(1.1);
+        }
+
+        </style>
+</head>
+<body style="background: linear-gradient(160deg, #0a0305 0%, #0d0508 40%, #120608 70%, #0a0305 100%); min-height:100vh;" class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden flex flex-col min-h-screen text-left">
+
+    <!-- ========================================== -->
+    <!-- NAVEGACIÓN (HEADER GLOBAL COMPLETO)        -->
+    <!-- ========================================== -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent py-4 text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center glass-dark rounded-2xl px-4 lg:px-6 py-3 shadow-lg transition-all duration-300 border border-white/10" id="nav-container">
+                
+                <!-- Logo INTACTO -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="https://akira.georgeleines.com/" class="flex items-center group transition-all duration-300">
+                        <img src="https://i.postimg.cc/qBn9hWFy/akirabox-logo-black.webp" alt="Logotipo Oficial Akira Box" class="h-8 lg:h-10 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+                    </a>
+                </div>
+
+                <!-- Menú Desktop -->
+                <nav class="hidden lg:flex lg:space-x-1 xl:space-x-4 items-center">
+                    <a href="https://akira.georgeleines.com/" class="text-white hover:text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-medium transition-colors font-bold">Inicio</a>
+                    <a href="https://akira.georgeleines.com/empresa-courier-en-quito-guayaquil-ecuador/" class="text-white hover:text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-medium transition-colors font-bold">Sobre Nosotros</a>
+
+                    <!-- Tarifas Dropdown -->
+                    <div class="relative nav-dropdown">
+                        <button class="flex items-center text-white hover:text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-bold transition-colors focus:outline-none">
+                            Tarifas <i class="ph ph-caret-down ml-1"></i>
+                        </button>
+                        <div class="absolute left-0 top-full pt-2 w-64 dropdown-menu">
+                            <div class="section-card bg-brand-card rounded-xl shadow-xl border border-white/10 p-2 overflow-hidden text-left">
+                                <div class="p-3 bg-brand-dark rounded-lg mb-2 text-left border-l-4 border-brand-primary">
+                                    <h4 class="text-[10px] font-black text-brand-primary uppercase tracking-widest mb-2">🇨🇳 China</h4>
+                                    <a href="https://akira.georgeleines.com/importaciones-desde-china/" class="block px-3 py-2 text-sm text-gray-300 hover:bg-brand-primary/10 hover:text-brand-primary rounded-md transition-colors font-bold">Personal</a>
+                                    <a href="https://akira.georgeleines.com/importaciones-desde-china-para-negocios/" class="block px-3 py-2 text-sm text-gray-300 hover:bg-brand-primary/10 hover:text-brand-primary rounded-md transition-colors font-bold">Negocios</a>
+                                </div>
+                                <div class="p-3 bg-brand-dark rounded-lg text-left border-l-4 border-brand-primary">
+                                    <h4 class="text-[10px] font-black text-brand-primary uppercase tracking-widest mb-2">🇺🇸 USA</h4>
+                                    <a href="https://akira.georgeleines.com/importaciones-desde-estados-unidos/" class="block px-3 py-2 text-sm text-gray-300 hover:bg-brand-primary/10 hover:text-brand-primary rounded-md transition-colors font-bold">Personal</a>
+                                    <a href="https://akira.georgeleines.com/importaciones-desde-usa/" class="block px-3 py-2 text-sm text-gray-300 hover:bg-brand-primary/10 hover:text-brand-primary rounded-md transition-colors font-bold">Negocios</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Servicios Dropdown -->
+                    <div class="relative nav-dropdown text-left">
+                        <button class="flex items-center text-white hover:text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-medium transition-colors focus:outline-none font-bold">
+                            Servicios <i class="ph ph-caret-down ml-1"></i>
+                        </button>
+                        <div class="absolute -left-32 top-full pt-2 w-[600px] dropdown-menu text-left">
+                            <div class="section-card bg-brand-card rounded-xl shadow-2xl border border-white/10 p-4 flex gap-4">
+                                <div class="flex-1">
+                                    <h4 class="text-[10px] font-black text-brand-primary uppercase border-b border-white/10 pb-2 mb-3 tracking-widest text-left">Especializados</h4>
+                                    <div class="space-y-1">
+                                        <a href="https://akira.georgeleines.com/ultima-milla/" class="flex items-center p-2 hover:bg-white/5 rounded-lg transition-colors group/item">
+                                            <div class="bg-brand-primary/10 text-brand-primary p-2 rounded-md mr-3 group-hover/item:bg-brand-primary group-hover/item:text-white transition-colors"><i class="ph ph-truck text-lg"></i></div>
+                                            <div><p class="text-sm font-semibold text-white leading-tight">Última Milla</p></div>
+                                        </a>
+                                        <a href="https://akira.georgeleines.com/representacion-de-marca/" class="flex items-center p-2 hover:bg-white/5 rounded-lg transition-colors group/item">
+                                            <div class="bg-brand-primary/10 text-brand-primary p-2 rounded-md mr-3 group-hover/item:bg-brand-primary group-hover/item:text-white transition-colors"><i class="ph ph-star text-lg"></i></div>
+                                            <div><p class="text-sm font-semibold text-white leading-tight text-left">Representación</p></div>
+                                        </a>
+                                        <a href="https://akira.georgeleines.com/personal-shopper/" class="flex items-center p-2 hover:bg-white/5 rounded-lg transition-colors group/item">
+                                            <div class="bg-brand-primary/10 text-brand-primary p-2 rounded-md mr-3 group-hover/item:bg-brand-primary group-hover/item:text-white transition-colors"><i class="ph ph-shopping-bag text-lg"></i></div>
+                                            <div><p class="text-sm font-semibold text-white leading-tight text-left">Personal Shopper</p></div>
+                                        </a>
+                                        <a href="https://akira.georgeleines.com/oficina-virtual-ten-tu-propia-marca-de-courier/" class="flex items-center p-2 hover:bg-white/5 rounded-lg transition-colors group/item text-left">
+                                            <div class="bg-brand-primary/10 text-brand-primary p-2 rounded-md mr-3 group-hover/item:bg-brand-primary group-hover/item:text-white transition-colors"><i class="ph ph-buildings text-lg"></i></div>
+                                            <div><p class="text-sm font-semibold text-white leading-tight">Oficina Virtual</p></div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="flex-1 bg-brand-dark border border-white/5 p-4 rounded-xl text-left">
+                                    <h4 class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-3 text-left">Categorías Courier</h4>
+                                    <ul class="space-y-2 text-sm text-left">
+                                        <li><a href="https://akira.georgeleines.com/categoria-a/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat A - Documentos</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-b/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat B - 4x4 Personal</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-c/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat C - Comercial</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-d/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat D - Ropa</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-e-medicamentos-con-receta-medica/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat E - Medicamentos</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-f-libros-de-lectura/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat F - Libros</a></li>
+                                        <li><a href="https://akira.georgeleines.com/categoria-g-migrantes-ecuatorianos/" class="text-gray-300 hover:text-brand-primary flex items-center font-bold">Cat G - Migrantes</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative nav-dropdown text-left text-left text-left text-left text-left">
+                        <button class="flex items-center text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-bold transition-colors focus:outline-none">
+                            Transparencia <i class="ph ph-caret-down ml-1"></i>
+                        </button>
+                        <div class="absolute right-0 top-full pt-2 w-56 dropdown-menu">
+                            <div class="section-card bg-brand-card rounded-xl shadow-xl border border-white/10 py-2 text-left">
+                                <a href="https://akira.georgeleines.com/proteccion-de-datos-personales/" class="block px-4 py-2 text-sm text-brand-primary font-bold bg-brand-primary/10 hover:text-white transition-colors">Protección de Datos</a>
+                                <a href="https://akira.georgeleines.com/responsabilidad-social/" class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-brand-primary transition-colors">Responsabilidad Social</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://akira.georgeleines.com/contacto/" class="text-white hover:text-brand-primary px-2 xl:px-3 py-2 rounded-md text-sm font-medium transition-colors">Contáctanos</a>
+                </nav>
+
+                <!-- Botones Acción -->
+                <div class="hidden lg:flex items-center space-x-2 xl:space-x-3 text-left">
+                    <a href="https://akiraboxcourier.helgasys.com/login" target="_blank" rel="noopener noreferrer" class="text-white border border-white/30 hover:bg-white/10 px-3 py-2 rounded-lg text-sm font-semibold transition-all flex items-center gap-1 xl:gap-2 backdrop-blur-sm whitespace-nowrap">
+                        <i class="ph ph-sign-in text-lg font-bold"></i> <span class="whitespace-nowrap font-bold uppercase text-[10px] tracking-widest">CASILLERO</span>
+                    </a>
+                    <a href="https://akira.georgeleines.com/cotizacion-courier-en-quito-ecuador/" class="btn-gradient text-white px-3 xl:px-4 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-1 xl:gap-2 whitespace-nowrap">
+                        COTIZAR <i class="ph ph-arrow-right font-bold"></i>
+                    </a>
+                </div>
+
+                <!-- Botón Móvil -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-brand-primary focus:outline-none p-2" aria-label="Abrir Menú">
+                        <i class="ph ph-list text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark/98 backdrop-blur-xl border-t border-white/10 mt-2 text-left absolute w-full left-0 z-50">
+            <div class="px-6 py-8 space-y-2 h-[80vh] overflow-y-auto">
+                <a href="https://akira.georgeleines.com/" class="block px-3 py-3 text-base font-bold text-white border-b border-white/5 hover:text-brand-primary transition-colors">Inicio</a>
+                <a href="https://akira.georgeleines.com/empresa-courier-en-quito-guayaquil-ecuador/" class="block px-3 py-3 text-base font-bold text-white border-b border-white/5 hover:text-brand-primary transition-colors">Sobre Nosotros</a>
+                
+                <!-- Acordeón Móvil: Tarifas -->
+                <div class="border-b border-white/5">
+                    <button class="w-full flex justify-between items-center px-3 py-4 text-base font-bold text-white focus:outline-none accordion-btn">
+                        Tarifas <i class="ph ph-caret-down transition-transform"></i>
+                    </button>
+                    <div class="hidden px-4 pb-4 accordion-content bg-white/5 rounded-xl mb-2">
+                        <p class="py-3 text-xs text-brand-primary font-black uppercase tracking-widest">China 🇨🇳</p>
+                        <a href="https://akira.georgeleines.com/importaciones-desde-china/" class="block pl-4 py-2 text-sm text-gray-300">Personal</a>
+                        <a href="https://akira.georgeleines.com/importaciones-desde-china-para-negocios/" class="block pl-4 py-2 text-sm text-gray-300">Negocios</a>
+                        <p class="py-3 text-xs text-brand-primary font-black uppercase tracking-widest mt-2">USA 🇺🇸</p>
+                        <a href="https://akira.georgeleines.com/importaciones-desde-estados-unidos/" class="block pl-4 py-2 text-sm text-gray-300">Personal</a>
+                        <a href="https://akira.georgeleines.com/importaciones-desde-usa/" class="block pl-4 py-2 text-sm text-gray-300">Negocios</a>
+                    </div>
+                </div>
+
+                <!-- Acordeón Móvil: Servicios -->
+                <div class="border-b border-white/5">
+                    <button class="w-full flex justify-between items-center px-3 py-4 text-base font-bold text-white focus:outline-none accordion-btn">
+                        Servicios <i class="ph ph-caret-down transition-transform"></i>
+                    </button>
+                    <div class="hidden px-4 pb-4 accordion-content bg-white/5 rounded-xl mb-2">
+                        <a href="https://akira.georgeleines.com/ultima-milla/" class="block pl-4 py-3 text-sm text-gray-300 hover:text-brand-primary transition-colors">Última Milla</a>
+                        <a href="https://akira.georgeleines.com/representacion-de-marca/" class="block pl-4 py-3 text-sm text-gray-300 hover:text-brand-primary transition-colors">Representación</a>
+                        <a href="https://akira.georgeleines.com/personal-shopper/" class="block pl-4 py-3 text-sm text-gray-300 hover:text-brand-primary transition-colors">Personal Shopper</a>
+                        <a href="https://akira.georgeleines.com/oficina-virtual-ten-tu-propia-marca-de-courier/" class="block pl-4 py-3 text-sm text-gray-300 hover:text-brand-primary transition-colors">Oficina Virtual</a>
+                        <p class="pl-4 py-3 text-xs text-brand-primary font-black uppercase tracking-widest mt-2">Categorías Aduana</p>
+                        <div class="grid grid-cols-1 gap-2 pl-4">
+                            <a href="https://akira.georgeleines.com/categoria-a/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat A - Documentos</a>
+                            <a href="https://akira.georgeleines.com/categoria-b/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat B - 4x4</a>
+                            <a href="https://akira.georgeleines.com/categoria-c/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat C - Comercial</a>
+                            <a href="https://akira.georgeleines.com/categoria-d/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat D - Ropa</a>
+                            <a href="https://akira.georgeleines.com/categoria-e-medicamentos-con-receta-medica/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat E - Medicinas</a>
+                            <a href="https://akira.georgeleines.com/categoria-f-libros-de-lectura/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat F - Libros</a>
+                            <a href="https://akira.georgeleines.com/categoria-g-migrantes-ecuatorianos/" class="text-sm text-gray-400 hover:text-brand-primary transition-colors">Cat G - Migrantes</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="border-b border-white/5">
+                    <button class="w-full flex justify-between items-center px-3 py-4 text-base font-bold text-brand-primary focus:outline-none accordion-btn">
+                        Transparencia <i class="ph ph-caret-down transition-transform"></i>
+                    </button>
+                    <div class="hidden mt-4 space-y-4 pl-4 accordion-content bg-white/5 rounded-xl mb-2">
+                        <a href="https://akira.georgeleines.com/proteccion-de-datos-personales/" class="block pl-4 py-2 text-sm text-brand-primary font-bold">Protección de Datos</a>
+                        <a href="https://akira.georgeleines.com/responsabilidad-social/" class="block pl-4 py-2 text-sm text-gray-300 hover:text-brand-primary transition-colors">Responsabilidad Social</a>
+                    </div>
+                </div>
+
+                <a href="https://akira.georgeleines.com/contacto/" class="block px-3 py-4 text-base font-bold text-white border-b border-white/5 hover:text-brand-primary transition-colors">Contáctanos</a>
+                
+                <div class="pt-8 px-3 flex flex-col gap-4">
+                    <a href="https://akiraboxcourier.helgasys.com/login" target="_blank" class="w-full text-center border-2 border-white/30 text-white py-4 rounded-2xl font-black tracking-widest uppercase hover:bg-white/10 transition-colors">Casillero</a>
+                    <a href="https://akira.georgeleines.com/cotizacion-courier-en-quito-ecuador/" class="btn-gradient w-full text-center text-white py-4 rounded-2xl font-black tracking-widest uppercase shadow-xl">Cotizar Envío</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="pt-48 pb-24 bg-brand-dark relative overflow-hidden text-left">
+        <div class="absolute inset-0 z-0 text-left">
+            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1920&auto=format&fit=crop" alt="Protección de Datos Akira Box" class="w-full h-full object-cover opacity-20 text-left">
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/50 via-brand-dark to-brand-dark text-left"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center reveal text-left">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-brand-primary text-xs font-bold uppercase tracking-widest mb-8 backdrop-blur-md text-left">
+                <i class="ph-fill ph-shield-check font-bold text-left text-left text-left"></i> Privacidad Garantizada
+            </div>
+            <h1 class="text-4xl md:text-7xl font-extrabold text-white mb-6 tracking-tight leading-tight max-w-5xl mx-auto text-center text-left">
+                Protección de sus <span class="text-gradient-red text-left">Datos Personales</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-400 max-w-3xl mx-auto font-light leading-relaxed text-center text-left text-left">
+                En Akira Box, su seguridad y confianza son nuestro pilar fundamental. Gestionamos su información bajo los más estrictos estándares legales del Ecuador.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTENIDO LEGAL -->
+    <main class="py-24 bg-brand-dark relative z-20 -mt-12 rounded-t-[4rem] text-left border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
+            
+            <div class="legal-card mb-12 reveal text-left">
+                <h2 class="text-3xl font-black text-white mb-8 border-b-4 border-brand-primary inline-block pb-2 text-left">1. Identidad y Responsabilidad</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-6 text-left">
+                    Akira Box (en adelante "La Empresa"), con domicilio principal en Quito, Ecuador, es el responsable del tratamiento de sus datos personales. Nos comprometemos a proteger su privacidad y a dar cumplimiento a la Ley Orgánica de Protección de Datos Personales (LOPDP).
+                </p>
+                <p class="text-gray-400 text-lg leading-relaxed text-left text-left">
+                    El uso de nuestro sitio web y servicios de courier implica la aceptación de estas políticas. Si no está de acuerdo, por favor absténgase de proporcionar información personal.
+                </p>
+            </div>
+
+            <div class="legal-card mb-12 reveal text-left text-left">
+                <h2 class="text-3xl font-black text-white mb-8 border-b-4 border-brand-primary inline-block pb-2 text-left text-left">2. Finalidad del Tratamiento</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-4 text-left">Los datos recopilados serán utilizados estrictamente para:</p>
+                <ul class="space-y-4 text-gray-400 text-lg text-left text-left">
+                    <li class="flex gap-4 text-left"><i class="ph ph-check-circle text-brand-primary text-2xl font-bold text-left"></i> Gestión logística de sus envíos y desaduanización.</li>
+                    <li class="flex gap-4 text-left"><i class="ph ph-check-circle text-brand-primary text-2xl font-bold text-left"></i> Creación y mantenimiento de su casillero internacional.</li>
+                    <li class="flex gap-4 text-left"><i class="ph ph-check-circle text-brand-primary text-2xl font-bold text-left"></i> Notificaciones de estado de paquetes y facturación.</li>
+                    <li class="flex gap-4 text-left"><i class="ph ph-check-circle text-brand-primary text-2xl font-bold text-left"></i> Cumplimiento de obligaciones legales ante el SENAE y Mintel.</li>
+                </ul>
+            </div>
+
+            <div class="legal-card mb-12 reveal text-left text-left text-left">
+                <h2 class="text-3xl font-black text-white mb-8 border-b-4 border-brand-primary inline-block pb-2 text-left text-left text-left">3. Sus Derechos (ARCO)</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-6 text-left text-left">
+                    Usted, como titular de los datos, tiene derecho a solicitar en cualquier momento el **Acceso, Rectificación, Cancelación u Oposición** al tratamiento de sus datos personales.
+                </p>
+                <div class="section-card bg-brand-card p-8 rounded-3xl border border-brand-primary/20 text-left text-left">
+                    <p class="text-brand-primary font-black mb-2 text-left text-left">Para ejercer sus derechos:</p>
+                    <p class="text-gray-300 font-bold text-left text-left">Envíe un correo a <a href="mailto:datos@akiraboxecu.com" class="underline hover:text-white transition-colors text-left text-left">datos@akiraboxecu.com</a> adjuntando su documento de identidad.</p>
+                </div>
+            </div>
+
+            <div class="legal-card reveal text-left text-left text-left text-left">
+                <h2 class="text-3xl font-black text-white mb-8 border-b-4 border-brand-primary inline-block pb-2 text-left text-left text-left text-left">4. Seguridad de la Información</h2>
+                <p class="text-gray-400 text-lg leading-relaxed text-left text-left text-left">
+                    Implementamos medidas técnicas y organizativas para prevenir la pérdida, mal uso, alteración o acceso no autorizado a su información. Utilizamos protocolos de cifrado SSL en todas nuestras transacciones digitales para garantizar que su experiencia de importación sea 100% segura.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER GLOBAL REPARADO CON REDES SOCIALES -->
+    <footer class="bg-brand-dark pt-20 pb-10 border-t border-white/10 text-gray-400 mt-auto text-center md:text-left text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left text-left">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16 text-left text-left text-left">
+                
+                <div class="lg:col-span-2 text-center md:text-left text-left text-left text-left">
+                    <a href="https://akira.georgeleines.com/" class="inline-block mb-6 group mx-auto md:mx-0 text-left">
+                        <img src="https://i.postimg.cc/qBn9hWFy/akirabox-logo-black.webp" alt="Akira Box Logo Footer" class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-all group-hover:scale-105 duration-300 text-left">
+                    </a>
+                    <p class="mb-6 max-w-sm text-sm leading-relaxed text-gray-400 mx-auto md:mx-0 text-center md:text-left text-left">
+                        Expertos en logística internacional de China y USA a Ecuador. Su privacidad es nuestra prioridad; importamos con seguridad y confianza garantizada.
+                    </p>
+                    <!-- REDES SOCIALES ACTUALIZADAS -->
+                    <div class="flex gap-4 justify-center md:justify-start text-left text-left text-left">
+                        <a href="https://www.facebook.com/profile.php?id=61572522705134" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors border border-white/10 text-left text-left"><i class="ph-fill ph-facebook-logo text-xl font-bold text-left text-left"></i></a>
+                        <a href="https://www.instagram.com/akiraboxec/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors border border-white/10 text-left text-left text-left"><i class="ph-fill ph-instagram-logo text-xl font-bold text-left text-left text-left"></i></a>
+                        <a href="https://www.tiktok.com/@akiraboxec" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors border border-white/10 text-left text-left text-left text-left"><i class="ph-fill ph-tiktok-logo text-xl font-bold text-left text-left text-left text-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="text-left text-left text-left text-left text-left">
+                    <h4 class="text-white font-bold mb-6 tracking-wider text-sm uppercase text-left text-left">Empresa</h4>
+                    <ul class="space-y-3 text-sm text-left">
+                        <li><a href="https://akira.georgeleines.com/" class="hover:text-brand-primary transition-colors text-left text-left">Inicio</a></li>
+                        <li><a href="https://akira.georgeleines.com/empresa-courier-en-quito-guayaquil-ecuador/" class="hover:text-brand-primary transition-colors text-left text-left text-left">Sobre Nosotros</a></li>
+                        <li><a href="https://akira.georgeleines.com/contacto/" class="hover:text-brand-primary transition-colors font-bold text-left text-left text-left">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <div class="text-left text-left text-left text-left text-left text-left">
+                    <h4 class="text-white font-bold mb-6 tracking-wider text-sm uppercase text-left text-left">Servicios</h4>
+                    <ul class="space-y-3 text-sm text-left">
+                        <li><a href="https://akira.georgeleines.com/cotizacion-courier-en-quito-ecuador/" class="hover:text-brand-primary transition-colors text-left text-left text-left">Cotizar Envío</a></li>
+                        <li><a href="https://akira.georgeleines.com/categoria-b/" class="hover:text-brand-primary transition-colors text-left text-left text-left text-left">Sistema 4x4</a></li>
+                        <li><a href="https://akira.georgeleines.com/importaciones-desde-china-para-negocios/" class="hover:text-brand-primary transition-colors text-left text-left text-left text-left text-left">Negocios China</a></li>
+                    </ul>
+                </div>
+
+                <div class="text-left text-left text-left text-left text-left text-left text-left">
+                    <h4 class="text-white font-bold mb-6 tracking-wider text-sm uppercase text-left text-left text-left text-left">Legal</h4>
+                    <ul class="space-y-3 text-sm text-left text-left">
+                        <li><a href="https://akira.georgeleines.com/proteccion-de-datos-personales/" class="text-brand-primary font-bold underline decoration-brand-primary text-left text-left text-left text-left">Privacidad</a></li>
+                        <li><a href="https://akira.georgeleines.com/responsabilidad-social/" class="hover:text-brand-primary transition-colors text-left text-left text-left text-left text-left">Responsabilidad</a></li>
+                        <li><a href="https://akira.georgeleines.com/gracias/" class="hover:text-brand-primary transition-colors text-left font-black text-left text-left text-left text-left text-left">Finalizar</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] font-black uppercase tracking-widest text-left text-left text-left text-left text-left text-left text-left">
+                <p>&copy; 2026 Akira Box Ecuador. Todos los derechos reservados. text-left text-left text-left text-left text-left text-left</p>
+                <p class="mt-2 md:mt-0 flex items-center gap-1 text-left text-left text-left text-left">
+                    Diseñado con <span class="text-brand-primary text-left text-left text-left text-left">🧡</span> por <a href="https://wa.me/593985755394" target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-brand-primary transition-colors font-black text-left text-left text-left text-left text-left">George Leines</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Lógica del Menú Móvil ---
+            const btn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const body = document.body;
+
+            const toggleMenu = () => {
+                menu.classList.toggle('hidden');
+                body.classList.toggle('menu-open');
+            };
+
+            if (btn) btn.addEventListener('click', toggleMenu);
+            if (closeBtn) closeBtn.addEventListener('click', toggleMenu);
+
+            const accordions = document.querySelectorAll('.accordion-btn');
+            accordions.forEach(acc => {
+                acc.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    accordions.forEach(otherAcc => {
+                        if (otherAcc !== this) {
+                            otherAcc.nextElementSibling.classList.add('hidden');
+                            otherAcc.querySelector('i').style.transform = 'rotate(0deg)';
+                        }
+                    });
+                    content.classList.toggle('hidden');
+                    icon.style.transform = content.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+                });
+            });
+
+            // --- Navbar scroll ---
+            const navContainer = document.getElementById('nav-container');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navContainer.classList.replace('bg-white/10', 'bg-brand-dark/95');
+                    navContainer.classList.replace('border-white/20', 'border-white/10');
+                } else {
+                    navContainer.classList.replace('bg-brand-dark/95', 'bg-white/10');
+                    navContainer.classList.replace('border-white/10', 'border-white/20');
+                }
+            });
+
+            // --- Reveal animations ---
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+            }, { threshold: 0.1 });
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
